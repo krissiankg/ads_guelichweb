@@ -6,7 +6,7 @@ Bienvenue sur le dépôt du projet officiel de **GUELICHWEB**, l'agence web et m
 
 ![Aperçu de la page offre.guelichweb.online](docs/apercu.jpg)
 
-### Ce que j'ai construit
+## Ce que j'ai construit
 
 - Conçu et développé la page de vente des sites GUELICHWEB pour les écoles, centres de formation, PME et ONG du Bénin.
 - Ajouté un tableau de bord admin pour suivre les demandes de projets, la newsletter, le concours et le portfolio.
