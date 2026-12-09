@@ -4,6 +4,14 @@ Bienvenue sur le dépôt du projet officiel de **GUELICHWEB**, l'agence web et m
 
 🔗 **Lien de Production :** [https://offre.guelichweb.online](https://offre.guelichweb.online)
 
+![Aperçu de la page offre.guelichweb.online](docs/apercu.jpg)
+
+## Ce que j'ai construit
+
+- Conçu et développé la page de vente des sites GUELICHWEB pour les écoles, centres de formation, PME et ONG du Bénin.
+- Ajouté un tableau de bord admin pour suivre les demandes de projets, la newsletter, le concours et le portfolio.
+- Sécurisé les formulaires publics (honeypot anti-spam, règles RLS Supabase) et optimisé le référencement local.
+
 ## ✨ Fonctionnalités Principales
 
 - **Développement & Design Premium :** Interface moderne avec des ambiances "glassmorphism", des animations subtiles (framer-motion-like via Tailwind) et un design fully-responsive.
