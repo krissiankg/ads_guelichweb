@@ -1,4 +1,4 @@
-# The site itself is deployed by Vercel's GitHub integration on every push to main.
+# The site itself is deployed to the OVH VPS by deploy-vps.yml on every push to main.
 name: CI — Build & Test
 
 on:
